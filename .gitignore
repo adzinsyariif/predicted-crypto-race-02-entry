@@ -1,0 +1,5 @@
+.env
+*.key
+node/.bot-state.json
+output/
+node_modules/

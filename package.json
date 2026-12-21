@@ -1,0 +1,18 @@
+{
+  "author": "adzinsyariif",
+  "description": "Vol-targeted long-only momentum bot for the make.fun predicted-crypto-race-02 bounty (MPPM gamma=10, BTC/ETH/SOL).",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "predicted-crypto-race-02-entry",
+  "private": true,
+  "scripts": {
+    "bot": "node node/bot.mjs",
+    "check": "node --check node/bot.mjs",
+    "dry-run": "DRY_RUN=1 node node/bot.mjs",
+    "start": "node --experimental-strip-types main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
